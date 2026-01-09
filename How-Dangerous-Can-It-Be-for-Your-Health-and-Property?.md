@@ -14,7 +14,7 @@ Mold can lead to costly damage. Starting from damaging the walls, foundation, an
 
 Not removing the mold can lead to serious health concerns and even damage your property. To stop further growth, make sure the humidity is below 50 percent, and the temperature is around 70 degrees. 
 
-**The Health Risk of Mold Growth **
+**The Health Risk of Mold Growth**
 
 Mold growth can cause serious health concern leading to breathing issues like coughing and wheezing. People often have allergic reactions and serious issues with their immune system from mold. Ideally, mold spores start thriving in damp places, including the bathroom and the basement. 
 
